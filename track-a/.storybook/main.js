@@ -1,10 +1,13 @@
-/** @type { import('@storybook/nextjs').StorybookConfig } */
+/** @type { import('@storybook/react-vite').StorybookConfig } */
 const config = {
   stories: ["../components/**/*.stories.@(js|jsx|mjs|ts|tsx)"],
   addons: ["@storybook/addon-essentials", "@storybook/addon-themes"],
   framework: {
-    name: "@storybook/nextjs",
+    name: "@storybook/react-vite",
     options: {}
+  },
+  docs: {
+    autodocs: "tag"
   }
 };
 

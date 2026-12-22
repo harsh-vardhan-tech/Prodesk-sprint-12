@@ -4,7 +4,7 @@ Notes on the prompts I used while putting together the Storybook library and Soc
 
 ## Storybook Setup (`track-a`)
 
-1. Asked for a clean Storybook 8 config inside Next.js (`@storybook/nextjs`) with `@storybook/addon-essentials` and `@storybook/addon-themes`.
+1. Asked for a clean Storybook 8 setup (`@storybook/react-vite`) inside the Next.js workspace with `@storybook/addon-essentials` and `@storybook/addon-themes`.
 2. Built isolated stories for `Button`, `Input`, and `ProductCard` with interactive controls for variants, disabled states, errors, and stock status.
 3. Added CSS variables for light and dark themes in `app/globals.css` and wired the theme switcher inside `.storybook/preview.js`.
 4. Added `track-a/vercel.json` so `npm run build-storybook` outputs `storybook-static` for static hosting.

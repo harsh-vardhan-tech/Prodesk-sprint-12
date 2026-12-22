@@ -17,7 +17,8 @@ const preview = {
         light: "light",
         dark: "dark"
       },
-      defaultTheme: "light"
+      defaultTheme: "light",
+      parentSelector: "html"
     }),
     (Story) => (
       <div className="story-stage">
