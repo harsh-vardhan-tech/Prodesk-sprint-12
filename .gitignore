@@ -1,0 +1,8 @@
+node_modules
+.next
+storybook-static
+dist
+.env
+.env.local
+.vercel
+.DS_Store
