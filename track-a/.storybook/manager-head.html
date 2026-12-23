@@ -1,0 +1,31 @@
+<style>
+  .chat-switcher-link {
+    position: fixed;
+    right: 14px;
+    bottom: 14px;
+    z-index: 9999;
+    padding: 7px 13px;
+    border-radius: 999px;
+    background: #18202a;
+    color: #ffffff;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    font-size: 12px;
+    font-weight: 600;
+    text-decoration: none;
+    border: 1px solid #3b4656;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.22);
+  }
+  .chat-switcher-link:hover {
+    background: #273342;
+  }
+</style>
+<script>
+  window.addEventListener("DOMContentLoaded", function () {
+    if (document.querySelector(".chat-switcher-link")) return;
+    var link = document.createElement("a");
+    link.href = "/chat/";
+    link.className = "chat-switcher-link";
+    link.textContent = "Open Live Chat (Track B) ->";
+    document.body.appendChild(link);
+  });
+</script>

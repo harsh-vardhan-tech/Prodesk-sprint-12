@@ -189,6 +189,22 @@ select {
   cursor: pointer;
 }
 
+.switch-link {
+  display: inline-block;
+  text-align: center;
+  font-size: 0.85rem;
+  font-weight: 500;
+  color: #2157b2;
+  text-decoration: none;
+  padding: 6px 8px;
+  border-radius: 6px;
+}
+
+.switch-link:hover {
+  background: #eef3fb;
+  text-decoration: underline;
+}
+
 .chat-panel {
   display: flex;
   flex-direction: column;

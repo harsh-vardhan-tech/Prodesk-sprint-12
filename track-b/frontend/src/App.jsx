@@ -219,6 +219,9 @@ export default function App() {
           </label>
 
           <button type="submit">Enter Room</button>
+          <a className="switch-link" href="/">
+            &lt;- Open Storybook (Track A)
+          </a>
         </form>
       </main>
     );
@@ -266,6 +269,9 @@ export default function App() {
         <button type="button" className="leave-btn" onClick={handleLeave}>
           Change User
         </button>
+        <a className="switch-link" href="/">
+          &lt;- Open Storybook (Track A)
+        </a>
       </aside>
 
       <section className="chat-panel">
