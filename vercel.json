@@ -1,0 +1,7 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "framework": null,
+  "installCommand": "npm --prefix track-a install && npm --prefix track-b/frontend install",
+  "buildCommand": "node scripts/build-combined.mjs",
+  "outputDirectory": "dist"
+}
